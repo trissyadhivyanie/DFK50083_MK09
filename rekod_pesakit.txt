@@ -1,0 +1,16 @@
+REKOD PESAKIT KLINIK
+
+Pesakit 1
+Nama: Ali
+Umur: 25
+BMI: 22.04
+
+Pesakit 2
+Nama: Siti
+Umur: 30
+BMI: 24.50
+
+Pesakit 3
+Nama: Kumar
+Umur: 28
+BMI: 27.10
